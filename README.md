@@ -15,4 +15,4 @@ Projects completed by Rawda Abdallah as part of the NexLevr December 2026 Intern
 - Model Context Protocol (MCP)
 - GitHub
 
-Completed as part of the NexLevr AI Integration internship program.
+Completed as part of the @Nexlevr AI Integration Internship – December 2026.
