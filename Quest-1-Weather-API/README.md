@@ -1,21 +1,13 @@
-# Quest 1 – Weather API Integration
+# Weather API with Postman
 
-## Objective
+A Postman collection that gets the current temperature, humidity and wind speed in Cairo from [Open-Meteo](https://open-meteo.com/), a public weather API.
 
-Use Postman to interact with a public weather API and understand how API requests and responses work.
+- Sends a GET request and returns the weather data as JSON
+- Tested with a successful `200 OK` response
+- Example use: helping a business plan outdoor work around the weather
 
-## Tools Used
+**[View the collection in Postman](https://www.postman.com/rawdaabdallah2005-1237665/nexlevr-ai-integration/collection/4r2fwvv/nexlevr-weather-api-integration)**
 
-- Postman
-- Weather API
-- JSON
+**Tools:** Postman, Open-Meteo API, JSON
 
-## Project
-
-The collection demonstrates how weather data can be retrieved through API requests and used to support business decisions.
-
-## Submission
-
-[View the published Postman collection](https://www.postman.com/rawdaabdallah2005-1237665/nexlevr-ai-integration/collection/4r2fwvv/nexlevr-weather-api-integration)
-
-Completed as part of the NexLevr AI Integration Beginner Track.
+Quest 1 of the NexLevr AI Integration internship, beginner track.
