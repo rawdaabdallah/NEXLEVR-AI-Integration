@@ -1,18 +1,12 @@
-# Quest 3 – API Keys Security Guide
+# API key security guide
 
-## Objective
+A two-page beginner's guide to keeping API keys safe. It covers:
 
-Create a beginner-friendly guide explaining how to store and manage API keys safely.
+- What an API key is and why it needs protecting
+- Storing keys in a `.env` file
+- Using `.gitignore` to keep keys out of GitHub
+- What to do if a key leaks
 
-## Topics Covered
+**[Read the guide (PDF)](./NEXLEVR_Quest_3_API_Keys_Guide_Final.pdf)**
 
-- What API keys are and why they need protection.
-- Storing API keys using .env files.
-- Using .gitignore to prevent accidental exposure on GitHub.
-- Responding to leaked API keys and rotating credentials.
-
-## Submission
-
-[Read the API Keys Security Guide (PDF)](./NEXLEVR_Quest_3_API_Keys_Guide_Final.pdf)
-
-Completed as part of the NexLevr AI Integration Beginner Track.
+Quest 3 of the NexLevr AI Integration internship, beginner track.
