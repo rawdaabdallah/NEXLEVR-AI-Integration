@@ -1,27 +1,18 @@
-# Quest 2 – Filesystem MCP Integration
+# Local file assistant with MCP
 
-## Objective
+Claude Desktop connected to a folder on my computer through a Filesystem MCP server, with manual approval to control file access.
 
-Connect Claude Desktop to a Filesystem MCP server and demonstrate controlled access to local files.
+I used it to analyse a sample list of customer leads:
 
-## Tools Used
+- Read the CSV file with the `read_text_file` tool
+- Calculated a total estimated value of 36,000 for the active leads
+- Ranked which customers to follow up with first
+- Left the original file unchanged
 
-- Claude Desktop
-- Filesystem MCP Server
-- CSV
+**[Watch the demo video](https://drive.google.com/file/d/13Q8zu30-UTlOft8GFMipzUkZpl9dALyr/view?usp=sharing)**
 
-## Project
+Private computer paths and device names are hidden in the video.
 
-- Configured the Filesystem MCP extension.
-- Used manual approval to control file access.
-- Analyzed a sample customer leads dataset using the read_text_file tool.
-- Calculated a total estimated active lead value of 36,000.
-- Prioritized customer follow-ups without modifying the source file.
+**Tools:** Claude Desktop, Filesystem MCP server, CSV
 
-## Submission
-
-[Watch the demonstration video](https://drive.google.com/file/d/13Q8zu30-UTlOft8GFMipzUkZpl9dALyr/view?usp=sharing)
-
-Private computer paths and device identifiers have been redacted.
-
-Completed as part of the NexLevr AI Integration Beginner Track.
+Quest 2 of the NexLevr AI Integration internship, beginner track.
